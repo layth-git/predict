@@ -1,0 +1,29 @@
+
+# Testing
+pytest==8.4.1
+pytest-cov==5.0.0
+httpx==0.25.1
+pytest-asyncio==0.23.7
+
+# Linting & formatting
+black==23.11.0
+ruff==0.8.4
+flake8==6.1.0
+isort==5.12.0
+
+# Security
+detect-secrets==1.5.0
+pip-audit==2.10.0
+safety==3.0.0
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.4.6
+
+# Notebooks
+nbstripout==0.7.1
+jupyter==1.0.0
+
+ipykernel==6.29.4
+
+# Pre-commit
